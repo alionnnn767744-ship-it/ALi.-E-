@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>LINGUA — رحلتك لإتقان الإنجليزية</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--line:#263650;--text:#eef4ff;--muted:#9aabc4;--cyan:#56d6d0;--blue:#6d8cff;--gold:#f4c76b;--green:#65d69a;--red:#ff7b86}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b3150 0,transparent 32%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+button{font:inherit;cursor:pointer;border:0}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#0b1220eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:23px;font-weight:900;letter-spacing:2px;direction:ltr;color:var(--cyan)}.brand span{color:white}
+nav{display:flex;gap:22px}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:var(--cyan)}
+.pill{background:#1d3448;color:var(--cyan);border:1px solid #2d5964;border-radius:30px;padding:7px 13px;font-size:12px}
+.hero{padding:72px 0 48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{color:var(--cyan);font-weight:bold;font-size:13px;letter-spacing:1px}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.2;margin:15px 0}.gradient{background:linear-gradient(90deg,var(--cyan),#9caeff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{padding:12px 20px;border-radius:12px;font-weight:bold}.primary{background:linear-gradient(100deg,var(--cyan),#78a9ff);color:#071321}.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+.hero-card{background:linear-gradient(145deg,#1c3048,#111b2c);border:1px solid #30445f;border-radius:24px;padding:25px;box-shadow:0 22px 70px #0005}.hero-card h3{margin:0 0 18px}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:#0e1929;border:1px solid var(--line);padding:17px;border-radius:15px}.stat strong{display:block;font-size:25px;color:var(--cyan)}.stat small{color:var(--muted)}
+.section{padding:42px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section h2{font-size:27px;margin:0}.sub{color:var(--muted);margin:5px 0 0}.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.level{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;transition:.2s}.level:hover{transform:translateY(-4px);border-color:#4e8793}.level-top{display:flex;justify-content:space-between;align-items:center}.level-code{font-size:25px;font-weight:900;direction:ltr;color:var(--cyan)}.level h3{margin:8px 0 3px}.level p{color:var(--muted);font-size:13px;min-height:45px;margin:0 0 15px}.bar{height:7px;background:#26364d;border-radius:20px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--blue));width:0}.level-foot{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:9px}.level button{margin-top:15px;width:100%;padding:9px;border-radius:10px;background:#20384b;color:var(--cyan);font-weight:bold}
+.dashboard{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.panel h3{margin:0 0 14px}.task{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#20394a;font-size:20px}.task small{color:var(--muted)}.task b{display:block}.task button{margin-right:auto;background:#233a50;color:var(--cyan);padding:7px 12px;border-radius:9px}
+.word-card{background:linear-gradient(135deg,#1d3d4b,#202c4b);border:1px solid #36536a;border-radius:18px;padding:22px;text-align:center}.word{font-size:30px;direction:ltr;font-weight:bold;color:var(--cyan)}.meaning{color:var(--muted)}.word-card button{margin:12px 4px 0;padding:8px 13px;border-radius:9px;background:#d9f7f2;color:#10202a;font-weight:bold}
+.quiz-box{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:18px}.q{font-size:20px;margin:8px 0 18px;direction:ltr;text-align:left}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{background:#1b2a40;border:1px solid #31445f;color:var(--text);padding:12px;border-radius:11px;text-align:left;direction:ltr}.choice:hover{border-color:var(--cyan)}.choice.correct{background:#173d35;border-color:var(--green)}.choice.wrong{background:#492630;border-color:var(--red)}#feedback{margin-top:14px;color:var(--muted);min-height:28px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;text-align:center;margin-top:45px}
+.modal{position:fixed;inset:0;background:#020712c9;display:none;place-items:center;padding:18px;z-index:10}.modal.show{display:grid}.modal-card{width:min(620px,100%);max-height:85vh;overflow:auto;background:#142137;border:1px solid #3a506e;border-radius:20px;padding:24px}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:#263952;color:white;border-radius:9px;padding:5px 12px}.lesson{background:#0e1929;border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0}.lesson b{color:var(--cyan)}.lesson p{margin:5px 0;color:#c5d2e5}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:45px}.level-grid{grid-template-columns:1fr 1fr}.dashboard{grid-template-columns:1fr}nav{display:none}}
+@media(max-width:520px){.wrap{padding:0 15px}.level-grid{grid-template-columns:1fr}.hero{gap:24px}.section-head{align-items:start;flex-direction:column}.choices{grid-template-columns:1fr}.nav{height:62px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">LINGUA<span>.</span></div><nav><a href="#levels">المستويات</a><a href="#plan">خطة التعلم</a><a href="#practice">اختبر نفسك</a></nav><span class="pill">من A1 إلى C2</span></div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">تعلم بذكاء • تقدّم بثبات</div><h1>افتح لنفسك<br><span class="gradient">عالم الإنجليزية</span></h1><p class="lead">من أول كلمة إلى الطلاقة والاحتراف. مسار تعليمي منظم يجمع القواعد والمفردات والاستماع والقراءة والكتابة والمحادثة، مع تدريبات تقيس تقدمك.</p><div class="actions"><button class="btn primary" onclick="document.querySelector('#levels').scrollIntoView({behavior:'smooth'})">ابدأ رحلتك الآن</button><button class="btn secondary" onclick="document.querySelector('#practice').scrollIntoView({behavior:'smooth'})">جرّب اختبار المستوى</button></div></div>
+<div class="hero-card"><h3>لوحة رحلتك التعليمية</h3><div class="stat-grid"><div class="stat"><strong id="doneCount">0</strong><small>دروس مكتملة</small></div><div class="stat"><strong id="xpCount">0</strong><small>نقطة خبرة XP</small></div><div class="stat"><strong id="streakCount">1</strong><small>أيام التعلّم</small></div><div class="stat"><strong>6</strong><small>مستويات رئيسية</small></div></div><p class="sub" style="margin-top:18px">كل درس تنهيه يضيف إلى تقدمك تلقائيًا على هذا الجهاز.</p></div>
+</section>
+<section class="section" id="levels"><div class="section-head"><div><h2>اختر مستواك</h2><p class="sub">ستة مستويات متدرجة وفق الإطار الأوروبي المرجعي CEFR.</p></div><span class="pill">مسار منظم</span></div><div class="level-grid" id="levelGrid"></div></section>
+<section class="section" id="plan"><div class="section-head"><div><h2>ماذا ستتعلم؟</h2><p class="sub">توازن بين المعرفة والتطبيق العملي.</p></div></div><div class="dashboard">
+<div class="panel"><h3>خطة التعلم اليومية</h3>
+<div class="task"><div class="task-icon">📘</div><div><b>القواعد Grammar</b><small>افهم تركيب الجملة واستخدم القواعد في سياقها.</small></div></div>
+<div class="task"><div class="task-icon">🧠</div><div><b>المفردات Vocabulary</b><small>كلمات وتعبيرات شائعة مع أمثلة واقعية.</small></div></div>
+<div class="task"><div class="task-icon">🎧</div><div><b>الاستماع Listening</b><small>تدرب على فهم النطق والكلام الطبيعي.</small></div></div>
+<div class="task"><div class="task-icon">🗣️</div><div><b>التحدث Speaking</b><small>كوّن إجابات وتدرّب على التعبير بثقة.</small></div></div>
+<div class="task"><div class="task-icon">✍️</div><div><b>القراءة والكتابة</b><small>اقرأ نصوصًا متدرجة واكتب بوضوح ودقة.</small></div></div>
+</div>
+<div class="panel"><h3>كلمة اليوم</h3><div class="word-card"><div class="word" id="word">Curious</div><div class="meaning" id="meaning">فضولي / محب للاستطلاع</div><button onclick="speakWord()">🔊 استمع للنطق</button><button onclick="nextWord()">كلمة أخرى ↻</button></div><p class="sub" style="margin-top:14px;text-align:center">حاول كتابة جملة جديدة باستخدام الكلمة.</p></div>
+</div></section>
+<section class="section" id="practice"><div class="section-head"><div><h2>اختبر نفسك</h2><p class="sub">سؤال قصير في القواعد. اختر الإجابة الصحيحة.</p></div><span class="pill">تدريب تفاعلي</span></div><div class="quiz-box"><div class="eyebrow">GRAMMAR • A1</div><div class="q">She _____ to school every day.</div><div class="choices" id="choices"></div><div id="feedback" aria-live="polite">اختر إجابتك لمعرفة التفسير.</div><button class="btn secondary" style="margin-top:12px" onclick="newQuestion()">سؤال آخر</button></div></section>
+</main>
+<footer><div class="wrap">LINGUA © 2026 — تعلّم الإنجليزية خطوة بخطوة<br><span>محتوى تعليمي تجريبي قابل للتوسّع وإضافة دروس واختبارات جديدة.</span></div></footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-card"><div class="modal-head"><h2 id="modalTitle">المستوى</h2><button class="close" onclick="closeModal()">إغلاق</button></div><p class="sub" id="modalDesc"></p><div id="lessonList"></div></div></div>
+<script>
+const levels=[
+{code:'A1',name:'مبتدئ',en:'Beginner',desc:'ابدأ من الصفر: التعارف، الجمل الأساسية، والأفعال اليومية.',lessons:['الحروف والأصوات الإنجليزية','الضمائر وفعل be','أدوات النكرة a / an','المضارع البسيط','السؤال والنفي','الأرقام والوقت والتعارف']},
+{code:'A2',name:'مبتدئ متقدم',en:'Elementary',desc:'تحدث عن حياتك وروتينك ومواقفك اليومية.',lessons:['الماضي البسيط','المستقبل والخطط','الأسماء المعدودة وغير المعدودة','المقارنة والتفضيل','الطلب والاتجاهات','كتابة فقرة قصيرة']},
+{code:'B1',name:'متوسط',en:'Intermediate',desc:'عبّر عن آرائك واحكِ التجارب وافهم نصوصًا أطول.',lessons:['الأزمنة الأساسية ومراجعتها','المضارع التام','الجمل الشرطية الأولى والثانية','المبني للمجهول','التعبير عن الرأي','كتابة بريد ورسالة']},
+{code:'B2',name:'فوق المتوسط',en:'Upper Intermediate',desc:'ناقش موضوعات متنوعة واستخدم تراكيب أكثر دقة.',lessons:['الأفعال الناقصة المتقدمة','الجمل الموصولة','الشرطيات المختلطة','الكلام المنقول','الروابط وأدوات الربط','المقال الحِجاجي والمناظرة']},
+{code:'C1',name:'متقدم',en:'Advanced',desc:'افهم اللغة المعقدة وتواصل بمرونة في الدراسة والعمل.',lessons:['الفروق الدقيقة في المعنى','التعبيرات الاصطلاحية','التراكيب المتقدمة','الأسلوب الرسمي والأكاديمي','تلخيص وتحليل النصوص','العروض والمناقشات']},
+{code:'C2',name:'إتقان',en:'Proficiency',desc:'اقترب من أعلى درجات الدقة والطلاقة في مختلف السياقات.',lessons:['الدلالات والسياق الثقافي','التلاعب الأسلوبي والبلاغي','الكتابة الاحترافية','تحليل الخطاب','التواصل المتخصص','مشروع نهائي شامل']}
+];
+let completed=JSON.parse(localStorage.getItem('lingua_done')||'[]');
+let xp=Number(localStorage.getItem('lingua_xp')||0);
+function updateStats(){document.getElementById('doneCount').textContent=completed.length;document.getElementById('xpCount').textContent=xp;document.querySelectorAll('.level').forEach((el,i)=>{let n=levels[i].lessons.filter((_,j)=>completed.includes(i+'-'+j)).length;el.querySelector('.bar i').style.width=(n/levels[i].lessons.length*100)+'%';el.querySelector('.percent').textContent=Math.round(n/levels[i].lessons.length*100)+'%'});}
+function renderLevels(){document.getElementById('levelGrid').innerHTML=levels.map((l,i)=>`<article class="level"><div class="level-top"><span class="level-code">${l.code}</span><span class="pill">${l.en}</span></div><h3>${l.name}</h3><p>${l.desc}</p><div class="bar"><i></i></div><div class="level-foot"><span>${l.lessons.filter((_,j)=>completed.includes(i+'-'+j)).length} من ${l.lessons.length} دروس</span><b class="percent">0%</b></div><button onclick="openLevel(${i})">عرض الدروس ←</button></article>`).join('');updateStats()}
+function openLevel(i){let l=levels[i];document.getElementById('modalTitle').textContent=l.code+' — '+l.name;document.getElementById('modalDesc').textContent=l.desc;document.getElementById('lessonList').innerHTML=l.lessons.map((lesson,j)=>{let done=completed.includes(i+'-'+j);return `<div class="lesson"><b>الدرس ${j+1}: ${lesson}</b><p>${done?'✓ أنهيت هذا الدرس':'اقرأ عنوان الدرس وابدأ بتطبيقه.'}</p><button class="btn ${done?'secondary':'primary'}" onclick="toggleDone(${i},${j})">${done?'إلغاء الإكمال':'تحديد كمكتمل +10 XP'}</button></div>`}).join('');document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function toggleDone(i,j){let k=i+'-'+j;if(completed.includes(k)){completed=completed.filter(x=>x!==k);xp=Math.max(0,xp-10)}else{completed.push(k);xp+=10}localStorage.setItem('lingua_done',JSON.stringify(completed));localStorage.setItem('lingua_xp',xp);openLevel(i);renderLevels()}
+const words=[['Curious','فضولي / محب للاستطلاع'],['Improve','يطوّر / يحسّن'],['Reliable','يمكن الاعتماد عليه'],['Opportunity','فرصة'],['Achieve','يحقق / ينجز'],['Although','على الرغم من']];
+let wi=0;function nextWord(){wi=(wi+1)%words.length;document.getElementById('word').textContent=words[wi][0];document.getElementById('meaning').textContent=words[wi][1]}
+function speakWord(){let u=new SpeechSynthesisUtterance(document.getElementById('word').textContent);u.lang='en-US';speechSynthesis.speak(u)}
+const questions=[{q:'She _____ to school every day.',a:['go','goes','going','gone'],c:1,e:'نستخدم goes مع She في المضارع البسيط، ونضيف s للفعل مع he / she / it.'},{q:'They _____ football now.',a:['play','plays','are playing','played'],c:2,e:'كلمة now تدل غالبًا على المضارع المستمر: am / is / are + verb-ing.'},{q:'I _____ a student.',a:['am','is','are','be'],c:0,e:'نستخدم am مع الضمير I في المضارع من فعل be.'},{q:'We _____ visit our uncle tomorrow.',a:['are','did','will','was'],c:2,e:'will + المصدر يُستخدم للتعبير عن المستقبل.'}];let qi=0;
+function showQuestion(){let q=questions[qi];document.querySelector('.q').textContent=q.q;document.getElementById('choices').innerHTML=q.a.map((a,i)=>`<button class="choice" onclick="answer(${i})">${String.fromCharCode(65+i)}. ${a}</button>`).join('');document.getElementById('feedback').textContent='اختر إجابتك لمعرفة التفسير.'}
+function answer(i){let q=questions[qi],buttons=[...document.querySelectorAll('.choice')];buttons.forEach((b,j)=>{b.disabled=true;if(j===q.c)b.classList.add('correct');else if(j===i)b.classList.add('wrong')});document.getElementById('feedback').textContent=(i===q.c?'إجابة صحيحة! ':'ليست الإجابة الصحيحة. ')+q.e}
+function newQuestion(){qi=(qi+1)%questions.length;showQuestion()}
+renderLevels();showQuestion();
+</script>
+</body></html>
